@@ -1,0 +1,4 @@
+profileData definido: SIM
+latestPosts count: 12
+posts count: 0
+postsData count: 12
